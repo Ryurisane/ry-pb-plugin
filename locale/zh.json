@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Power BI 操作台",
+    "description": "让智能体直接操作 Power BI：打开报表、检查本地模型、执行只读 DAX、刷新本地模型，并通过 REST 调用 Power BI 服务。桌面操作需要 Windows 版 Power BI Desktop；云端操作需要在环境变量中配置访问令牌或服务主体。"
+  }
+}

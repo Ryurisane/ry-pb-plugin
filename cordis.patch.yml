@@ -1,0 +1,4 @@
+- insert:
+    - id: powerbi-control
+      name: dsh-powerbi-control
+      config: {}

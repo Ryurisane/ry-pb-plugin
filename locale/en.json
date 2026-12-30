@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Power BI Control",
+    "description": "Lets the agent operate Power BI quickly: open reports, inspect local models, run read-only DAX, refresh a local model, and call Power BI Service REST APIs. Desktop actions need Windows Power BI Desktop; cloud actions need POWERBI_ACCESS_TOKEN or a service principal in the environment."
+  }
+}
